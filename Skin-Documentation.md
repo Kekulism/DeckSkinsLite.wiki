@@ -33,10 +33,10 @@ If this value is not specified, then the texture specified in the texture value 
  - **name** - If you want to specify a name that will show in-game when selecting your skin, you can specify 1 or more names with the name value. If you want the same name to display no matter what language setting is chosen in Balatro, you can specify your name in a string 
 ```(Ex: `name = "My Skin!"`) ```
  If you want to add different names depending on the chosen language, you can do it by setting the name value to a table, with different names corresponding to the key values of the different languages supported by Balatro's localizations. The formatting must be a proper table, but you don't need to add every langauge, just the ones you want to have localized names for. 
-
- **AGAIN, ALWAYS REMEMBER TO HAVE COMMAS AFTER AN ENTRY IN A TABLE IF THERE IS ANOTHER ENTRY AFTER IT!**
-
-The following example shows the proper formatting for a table, and it also uses every language that Balatro supports as of November 2024, so you can see what keys are used for different languages: 
+ 
+	 **AGAIN, ALWAYS REMEMBER TO HAVE COMMAS AFTER AN ENTRY IN A TABLE IF THERE IS ANOTHER ENTRY AFTER IT!**
+	 
+	The following example shows the proper formatting for a table, and it also uses every language that Balatro supports as of November 2024, so you can see what keys are used for different languages: 
 	 ```
 	 name = {
 	['en-us'] = "My Skin... in English!",       -- English
