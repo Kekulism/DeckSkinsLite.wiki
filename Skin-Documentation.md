@@ -1,5 +1,9 @@
 # DeckSkinsLite - Skin Documentation
 
+The following is an in-depth explanation for how to make a .lua file for a DeckSkinsLite skin, meant for beginners to Balatro modding and/or LUA code. If you're already familiar with either of these, then you likely don't need to read this.
+
+
+
 ## File Creation
 The first thing you're going to do when making any skin for DeckSkinsLite is create a .lua file in the /skins/ folder of the mod. You can name the file anything, just try to make sure it's unique so other modders aren't likely to make a skin with the same name.
 
