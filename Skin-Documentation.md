@@ -20,19 +20,20 @@ If this value is not specified, then the texture specified in the texture value 
 	```
 	cards = {'Jack', 'Queen', 'King', 'Ace'}
 	```
-	**Always remember to add commas in between entries, and wrap your strings in quotes.** 
+	**ALWAYS REMEMBER TO ADD COMMAS IN BETWEEN ENTRIES, AND WRAP YOUR STRINGS IN QUOTES!** 
+
 	Just like the suit values, individual cards in the list are not case sensitive, and can be also be recognized by just their first letter, meaning you can also format your cards value like this:
 	```
 	cards = {'J', 'Q', 'K', 'A'}
 	```
  - **id** - If you want to specify an ID that differs from the file name of your skin .lua file, you can specify it with the id value, just make sure it's wrapped in quotes (Ex: `id = "my_skin"`). 
  If this value is not included in the table, the file name of the .lua file will be used as the skin's ID.
- - **priority** - If you want to make sure your skin is always placed immediately after the official balatro collabs, or if you want to make sure it's always last in the list, you can specify a number as your priority value. By default, if the skin doesn't specify a priority value, they will be assigned with the value 1000, and knowing this, you can set a value below or above that to determine your skin's placement in the selection menu. The lower your priority number, the higher your chances of it being at the front of the selection after the official options, depending on what other skins you have, and vice versa.
+ - **priority** - If you want to make sure your skin is always placed immediately after the official Balatro collabs, or if you want to make sure it's always last in the list, you can specify a number as your priority value. By default, if the skin doesn't specify a priority value, they will be assigned with the value 1000, and knowing this, you can set a value below or above that to determine your skin's placement in the selection menu. The lower your priority number, the higher your chances of it being at the front of the selection after the official options, depending on what other skins you have, and vice versa.
  The priority value should be a number, meaning it is not a string and should not be wrapped in quotes. Despite this though, you can still specify a number in a string by wrapping your number in quotes. This is pointless, but you can do it, and the code will attempt to convert the string to a number. If it can't, then it will default to the normal value of 1000.
  - **name** - If you want to specify a name that will show in-game when selecting your skin, you can specify 1 or more names with the name value. If you want the same name to display no matter what language setting is chosen in Balatro, you can specify your name in a string 
 ```(Ex: `name = "My Skin!"`) ```
  If you want to add different names depending on the chosen language, you can do it by setting the name value to a table, with different names corresponding to the key values of the different languages supported by Balatro's localizations. The formatting must be a proper table, but you don't need to add every langauge, just the ones you want to have localized names for. 
- **Again, always remember to have commas after an entry in a table if there is another entry after it!**
+ **AGAIN, ALWAYS REMEMBER TO HAVE COMMAS AFTER AN ENTRY IN A TABLE IF THERE IS ANOTHER ENTRY AFTER IT!**
 The following example shows the proper formatting for a table, and it also uses every language that Balatro supports as of November 2024, so you can see what keys are used for different languages: 
 	 ```
 	 name = {
