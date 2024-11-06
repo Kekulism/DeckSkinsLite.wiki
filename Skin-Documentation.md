@@ -20,8 +20,8 @@ If this value is not specified, then the texture specified in the texture value 
 	```
 	cards = {'Jack', 'Queen', 'King', 'Ace'}
 	```
-**Always remember to add commas in between entries, and wrap your strings in quotes.** 
-Just like the suit values, individual cards in the list are not case sensitive, and can be also be recognized by just their first letter, meaning you can also format your cards value like this:
+	**Always remember to add commas in between entries, and wrap your strings in quotes.** 
+	Just like the suit values, individual cards in the list are not case sensitive, and can be also be recognized by just their first letter, meaning you can also format your cards value like this:
 	```
 	cards = {'J', 'Q', 'K', 'A'}
 	```
