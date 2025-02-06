@@ -61,7 +61,6 @@ If this value is not specified, then the texture specified in the texture value 
 	}
 	```
 	If the name value is not specified, then the ID of the skin will be used instead. The ID of the skin will also be used for any languages not specified if the name value is set to a table.
- - ***(EXPERIMENTAL VALUES SOON TO HAVE DOCUMENTATION, FOR NOW THEY DON'T. YOU CAN FIND THEM IN THE CODE IF YOU'RE CURIOUS THOUGH BUT THEY AREN'T STABLE)***
 
 ## Conclusion
 
